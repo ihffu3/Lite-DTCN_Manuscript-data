@@ -1,6 +1,21 @@
-# Lite-DTCN_Manuscript-data
+<img src="docs/visual/banner.svg" width="100%" alt="Lite-DTCN · Research archive" />
+
+<p align="center"><a href="https://doi.org/10.1016/j.phycom.2026.103495">Article</a> &nbsp;·&nbsp; <a href="data/summary/">Summary tables</a> &nbsp;·&nbsp; <a href="scripts/replot_public_summary.py">Replot</a> &nbsp;·&nbsp; <a href="scripts/verify_manifest.py">Verify</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3/Lite-DTCN_Manuscript-data/tree/25059ab9df1013b07e73593ce8bba4f94feb7226">Snapshot</a> &nbsp;·&nbsp; <a href="https://github.com/ihffu3">Yuchang Zhu</a></p>
+
+<h1 align="center">Lite-DTCN · Research archive</h1>
+
+<p align="center"><a href="https://doi.org/10.1016/j.phycom.2026.103495"><strong>Neural and classical CSI prediction: Accuracy, prediction cost, and downlink performance</strong></a><br>Yuchang Zhu · <em>Physical Communication</em> · 81 (2026), 103495</p>
 
 This repository contains selected, traceable first-party code and summary data for the Lite-DTCN CSI-prediction study. It is an archival research release, not a turnkey reproduction package. This release includes the A2e, noise-trained Lite, A1 link, ESPRIT, A7 Lite-history and control summaries alongside the earlier analyses.
+
+## Navigate the archive
+
+| Question | Source |
+| --- | --- |
+| How accurate are the predictions? | [NMSE summaries](data/summary/core_main_nmse.csv) |
+| Does the downlink benefit? | [Link metrics](data/summary/core_link_metric_panels.csv) · [300 km/h RZF comparison](data/summary/nmse_se_300_snr10_rzf.csv) |
+| How can I trace a reported number? | [Fact ledger](data/summary/facts.csv) · [Source map](data/summary/result_file_map.csv) |
+| Which files were released? | [SHA-256 manifest](manifest.json) · [License scope](LICENSE_SCOPE.md) |
 
 ## Scope and status
 
@@ -20,6 +35,8 @@ Raw CSI datasets, channel/prediction matrices, trained checkpoints/weights, per-
 - `scripts/verify_manifest.py` and `manifest.json`: verify the byte size and SHA-256 digest of released source/data files; generated figures are excluded.
 
 ## Release identity
+
+The linked [research snapshot](https://github.com/ihffu3/Lite-DTCN_Manuscript-data/tree/25059ab9df1013b07e73593ce8bba4f94feb7226) predates the README design update. Its code, scientific data and protocols are unchanged. The historical release note follows.
 
 The previous public repository commit `ec0df9a` is recorded in `data/summary/release_identity.csv` as the earlier public snapshot. The manuscript availability statement for this release will identify the actual repository commit created for this publication; no commit hash is predeclared here. The two PDF hashes in that CSV identify manuscript snapshots compiled before the repository-link update, not the final PDFs for this release. Final PDF identities are recorded in the local audit outside this repository. Manuscript PDFs and source are not included here.
 

@@ -30,8 +30,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18404,
-      "sha256": "b0af970e5765bc3a01fbcb96d47c6ee71e117879ffff14ae1cc702fa4a20b0ab"
+      "bytes": 20061,
+      "sha256": "a17746b5cef99459da53cd779fc7da6b6261748e88370eccbcc0996b56d19029"
     },
     {
       "path": "config/contracts.json",
@@ -507,6 +507,11 @@
       "path": "data/summary/width128_s30_h1_summary.csv",
       "bytes": 287,
       "sha256": "6d03cd7df4e37a05d3d2bac95fa2d1722a86daef99df49ea3fe7712439da79ff"
+    },
+    {
+      "path": "docs/visual/banner.svg",
+      "bytes": 40018,
+      "sha256": "3a33bd33e4673da84e799de34a1e37da2a8bc226beac624be4ead5caf6ec3f6d"
     },
     {
       "path": "requirements.txt",
